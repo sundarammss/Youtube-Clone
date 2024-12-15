@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f0f0f">
+  <title>YouTube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-area"><button class="icon-button" id="menu" aria-label="Toggle menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a class="brand" href="#"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><b>YouTube</b><sup>IN</sup></a></div>
+    <form class="search" id="searchForm"><input id="searchInput" placeholder="Search" aria-label="Search"><button class="search-submit" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button type="button" class="icon-button mic" aria-label="Voice search"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"/></svg></button></form>
+    <div class="top-actions"><button class="icon-button mobile-search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button><button class="create"><span>＋</span> Create</button><button class="icon-button notifications" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12h4"/></svg><i>9+</i></button><button class="avatar">S</button></div>
+  </header>
+  <aside class="sidebar" id="sidebar"><nav><a class="side-link selected" href="#"><span>⌂</span><small>Home</small></a><a class="side-link" href="#"><span>◉</span><small>Shorts</small></a><a class="side-link" href="#"><span>▣</span><small>Subscriptions</small></a></nav><div class="side-divider"></div><h3>You <b>›</b></h3><nav><a class="side-link" href="#"><span>◴</span><small>History</small></a><a class="side-link" href="#"><span>▤</span><small>Playlists</small></a><a class="side-link" href="#"><span>▶</span><small>Your videos</small></a><a class="side-link" href="#"><span>◷</span><small>Watch later</small></a><a class="side-link" href="#"><span>♡</span><small>Liked videos</small></a></nav><div class="side-divider"></div><h3>Explore</h3><nav><a class="side-link" href="#"><span>♬</span><small>Music</small></a><a class="side-link" href="#"><span>♧</span><small>Gaming</small></a><a class="side-link" href="#"><span>◉</span><small>Live</small></a><a class="side-link" href="#"><span>🏆</span><small>Sports</small></a></nav></aside>
+  <main class="content"><div class="chips" id="chips"></div><section class="grid" id="videos" aria-label="Recommended videos"></section></main>
+  <script src="script.js"></script>
+</body>
+</html>
